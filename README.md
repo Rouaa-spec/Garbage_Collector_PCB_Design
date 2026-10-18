@@ -2,7 +2,7 @@
 
 Ce dépôt rassemble les fichiers de conception matérielle de la carte de contrôle dédiée à un robot autonome de collecte et de tri de déchets. 
 
-La carte centralise la gestion de l'alimentation (Li-Ion), le pilotage des moteurs DC et l'acquisition des capteurs de navigation sur bus partagés.
+La carte est constituée de 4 couches (Layers) et elle centralise la gestion de l'alimentation (Li-Ion), le pilotage des moteurs DC et l'acquisition des capteurs de navigation sur bus partagés.
 
 ---
 
@@ -63,10 +63,38 @@ Répartition sur trois bus physiques I²C indépendants pour éviter la saturati
 
 ---
 
+## 👁️ Conception du PCB & Layer Stackup
+
+Le circuit imprimé de la carte de contrôle adopte une architecture à **4 couches** afin d'optimiser l'intégrité du signal, de minimiser les boucles de masse et de garantir une distribution stable de la puissance pour les moteurs.
+
+### Rôle des Couches (Stackup)
+1. **Couche supérieure (Top Layer) :** Dédiée principalement au routage des signaux et au placement des composants.
+2. **Couche interne 1 (In1 Layer) :** Dédiée au **Plan de Masse (GND)** pour assurer un blindage électromagnétique optimal.
+3. **Couche interne 2 (In2 Layer) :** Dédiée aux **Alimentations**, assurant la distribution propre des différentes lignes de puissance (VBUS, 3.3V, alimentation moteurs).
+4. **Couche inférieure (Bottom Layer) :** Dédiée au routage des **Signaux** secondaires et de retour.
+
+### Rendu Visualisation 3D
+<p align="center">
+<img width="800" alt="3d" src="https://github.com/user-attachments/assets/53548620-283f-4b29-8596-48ad3ba5c1fc" />
+</p>
+
+### Détail du Routage par Couche
+<p align="center">
+  <img width="800" alt="F Cu" src="https://github.com/user-attachments/assets/ceaf8b4f-f63f-4ce6-af8b-b629d8933376" />
+  <img width="800" alt="In1 Cu" src="https://github.com/user-attachments/assets/908a799f-e80e-4533-904b-c615b33a14da" />
+</p>
+<p align="center">
+  <img width="800" alt="In2 Cu" src="https://github.com/user-attachments/assets/b958390b-acfb-4718-93db-cd022388a96a" />
+  <img width="800" alt="B Cu" src="https://github.com/user-attachments/assets/e06eede6-ccc1-4e35-83e7-87cb37061d28" />
+</p>
+
+---
+
 ## 📂 Organisation du Dépôt
 
 ```text
-├── 📂 Hardware/               # Fichiers sources CAO KiCad (.kicad_sch, .kicad_pcb en cours)
+├── 📂 Hardware/               # Fichiers sources CAO KiCad (.kicad_sch, .kicad_pcb)
+├── 📂 Fab/                    # Dossier de fabrication (Gerbers, BOM, Pick-and-Place, Drills)
 ├── 📂 Documents/              # Livrables et visuels techniques
 │   ├── 📄 Schematic_Print.pdf # Schématique complet exporté en haute définition PDF
 └── 📄 README.md
