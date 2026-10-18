@@ -2,7 +2,7 @@
 
 Ce dépôt rassemble les fichiers de conception matérielle de la carte de contrôle dédiée à un robot autonome de collecte et de tri de déchets. 
 
-La carte est constituée de 4 couches (Layers) et elle centralise la gestion de l'alimentation (Li-Ion), le pilotage des moteurs DC et l'acquisition des capteurs de navigation sur bus partagés.
+La carte est constituée de **4 couches (Layers)** et elle centralise la gestion de l'alimentation (Li-Ion), le pilotage des moteurs DC et l'acquisition des capteurs de navigation sur bus partagés.
 
 ---
 
@@ -75,17 +75,28 @@ Le circuit imprimé de la carte de contrôle adopte une architecture à **4 couc
 
 ### Rendu Visualisation 3D
 <p align="center">
-<img width="800" alt="3d" src="https://github.com/user-attachments/assets/53548620-283f-4b29-8596-48ad3ba5c1fc" />
+<img width="700" alt="3d" src="https://github.com/user-attachments/assets/53548620-283f-4b29-8596-48ad3ba5c1fc" />
 </p>
 
 ### Détail du Routage par Couche
 <p align="center">
-  <img width="800" alt="F Cu" src="https://github.com/user-attachments/assets/ceaf8b4f-f63f-4ce6-af8b-b629d8933376" />
-  <img width="800" alt="In1 Cu" src="https://github.com/user-attachments/assets/908a799f-e80e-4533-904b-c615b33a14da" />
+ <strong>Couche Supérieure (F.Cu) — Signaux & Composants</strong><br>
+  <img width="600" alt="F Cu" src="https://github.com/user-attachments/assets/ceaf8b4f-f63f-4ce6-af8b-b629d8933376" />
 </p>
+
 <p align="center">
-  <img width="800" alt="In2 Cu" src="https://github.com/user-attachments/assets/b958390b-acfb-4718-93db-cd022388a96a" />
-  <img width="800" alt="B Cu" src="https://github.com/user-attachments/assets/e06eede6-ccc1-4e35-83e7-87cb37061d28" />
+ <strong>Couche Interne 1 (In1.Cu) — Plan de Masse (GND)</strong><br>
+  <img width="600" alt="In1 Cu" src="https://github.com/user-attachments/assets/908a799f-e80e-4533-904b-c615b33a14da" />
+</p>
+
+<p align="center">
+ <strong>Couche Interne 2 (In2.Cu) — Plan d'Alimentation (Power Bus)</strong><br>
+  <img width="600" alt="In2 Cu" src="https://github.com/user-attachments/assets/b958390b-acfb-4718-93db-cd022388a96a" />
+</p>
+
+<p align="center">
+ <strong>Couche Inférieure (B.Cu) — Signaux Secondaires</strong><br>
+  <img width="600" alt="B Cu" src="https://github.com/user-attachments/assets/e06eede6-ccc1-4e35-83e7-87cb37061d28" />
 </p>
 
 ---
