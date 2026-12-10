@@ -37,6 +37,12 @@ Répartition sur trois bus physiques I²C indépendants pour éviter la saturati
 * **Bus I²C3 :** Télémètres Laser ToF **VL53L0X** (Évitement d'obstacles) et capteur de couleur/proximité **APDS9960** (Tri des canettes). 
   * *Note de conception :* Les broches `XSHUT` des VL53L0X sont routées vers des GPIOs du STM32 pour configurer leurs adresses de manière logicielle et séquentielle.
 
+## 📸 Final board
+
+<p align="center">
+<img width="700" alt="IMG_20261104_155218_607" src="https://github.com/user-attachments/assets/4f4b22d8-2dd8-487c-940c-a48d91e25f99" />
+</p> 
+
 ---
 
 ## 📄 Dossier de Conception (Schématiques)
@@ -76,12 +82,6 @@ Le circuit imprimé de la carte de contrôle adopte une architecture à **4 couc
 ### Rendu Visualisation 3D
 <p align="center">
 <img width="700" alt="3d" src="https://github.com/user-attachments/assets/53548620-283f-4b29-8596-48ad3ba5c1fc" />
-</p>
-
-## 📸 Final board
-
-<p align="center">
-<img width="700" alt="IMG_20261104_155218_607" src="https://github.com/user-attachments/assets/4f4b22d8-2dd8-487c-940c-a48d91e25f99" />
 </p>
 
 ### Détail du Routage par Couche
