@@ -40,7 +40,7 @@ Répartition sur trois bus physiques I²C indépendants pour éviter la saturati
 ## 📸 Final board
 
 <p align="center">
-<img width="700" alt="IMG_20261104_155218_607" src="https://github.com/user-attachments/assets/4f4b22d8-2dd8-487c-940c-a48d91e25f99" />
+<img width="600" alt="IMG_20261104_155218_607" src="https://github.com/user-attachments/assets/4f4b22d8-2dd8-487c-940c-a48d91e25f99" />
 </p> 
 
 ---
