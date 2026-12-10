@@ -99,6 +99,11 @@ Le circuit imprimé de la carte de contrôle adopte une architecture à **4 couc
   <img width="600" alt="B Cu" src="https://github.com/user-attachments/assets/e06eede6-ccc1-4e35-83e7-87cb37061d28" />
 </p>
 
+## 📸 Final board
+
+<p align="center">
+<img width="3249" height="2523" alt="IMG_20261104_155218_607" src="https://github.com/user-attachments/assets/4f4b22d8-2dd8-487c-940c-a48d91e25f99" />
+</p>
 ---
 
 ## 📂 Organisation du Dépôt
